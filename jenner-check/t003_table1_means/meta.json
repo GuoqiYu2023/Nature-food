@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_table1_means",
+  "source_file": "Create restults for Table 1.sas",
+  "source_blob_sha": "20064bc3ddcb6c8e809c4f71bcf419cecff3e134",
+  "source_commit": "fe8d2924a28382d9dc4567e5ed264adf0f057018",
+  "notes": "Table 1 group comparison: lipid-adjustment formula (var_sqrt2/TotalLipid*100000), PROC SORT + PROC MEANS MEAN MEDIAN STD QRANGE MAX MIN BY amed_median, then PROC NPAR1WAY WILCOXON CLASS amed_median for a rank-sum test between diet-quality groups. Original LIBNAME (private birth-cohort dataset) replaced with 20 fabricated participants (sequential SYN### ids, no real values, 10/10 group split); chemical panel trimmed from ~90 variables to 2 (BetaHCH, HCB). Structure (SORT+MEANS BY-group, NPAR1WAY WILCOXON) is unchanged from upstream. Note: PROC MEANS's VAR var--var name-range syntax is preserved verbatim from upstream and works; PROC NPAR1WAY's VAR statement in this bundle uses explicit variable names instead of the same var--var range the upstream script uses there, because Jenner's NPAR1WAY VAR-statement parser rejects the -- name-range operator (confirmed engine bug, reported separately; PROC MEANS's VAR statement handles the identical operator correctly)."
+}

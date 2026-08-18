@@ -1,0 +1,68 @@
+     The GLIMMIX Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Distribution              normal
+Link Function           identity
+Estimation Technique        rspl
+Number of Observations        30
+
+       Number of Observations        
+
+Description                     Value
+---------------------------  --------
+Number of Observations Read        30
+Number of Observations Used        30
+
+  Covariance Parameter Estimates  
+
+Cov Parm   Subject        Estimate
+---------  -------------  --------
+Group Var  SITE_ID_fm002    0.0172
+Residual                    0.0528
+
+                  Solutions for Fixed Effects                   
+
+Effect                   Estimate  Std Error   t Value  Pr > |t|
+-----------------------  --------  ---------  --------  --------
+Intercept                 -2.9809     0.8663     -3.44    0.0036
+C(momrace)[T.1]           -0.2343     0.1893     -1.24    0.2349
+C(momrace)[T.2]           -0.3207     0.1854     -1.73    0.1042
+C(mombmi_group)[T.1]       0.1593     0.1745      0.91    0.3759
+C(mombmi_group)[T.2]      -0.0495     0.1272     -0.39    0.7025
+C(momedu)[T.1]             0.5332     0.1771      3.01    0.0088
+C(momedu)[T.2]            -0.0075     0.1586     -0.05    0.9631
+C(income_groupnew)[T.1]    0.1834     0.1508      1.22    0.2427
+C(income_groupnew)[T.2]   -0.0918     0.1535     -0.60    0.5588
+C(cotinine_group)[T.1]    -0.2730     0.1096     -2.49    0.0249
+aMed_noalc                 0.0098     0.0576      0.17    0.8670
+energy                     0.0007     0.0003      2.38    0.0309
+momage                    -0.0243     0.0110     -2.21    0.0434
+PA_Tot_v0                  0.1552     0.0859      1.81    0.0912
+parity                     0.0195     0.0490      0.40    0.6958
+
+      Fit Statistics       
+
+Statistic             Value
+-----------------  --------
+-2 Log Likelihood   45.7719
+
+  Obs                   Effect   Estimate    StdErr     tValue     Probt
+-----  -----------------------  ---------  --------  ---------  --------
+    1  Intercept                -2.980928   0.86628  -3.441068  0.003638
+    2  C(momrace)[T.1]          -0.234325  0.189344  -1.237567    0.2349
+    3  C(momrace)[T.2]          -0.320657  0.185356  -1.729951  0.104155
+    4  C(mombmi_group)[T.1]      0.159273   0.17454    0.91253  0.375924
+    5  C(mombmi_group)[T.2]     -0.049536   0.12724  -0.389313  0.702516
+    6  C(momedu)[T.1]            0.533239  0.177138   3.010308  0.008786
+    7  C(momedu)[T.2]           -0.007455  0.158558   -0.04702  0.963118
+    8  C(income_groupnew)[T.1]   0.183351  0.150773   1.216078  0.242747
+    9  C(income_groupnew)[T.2]  -0.091777  0.153496  -0.597915  0.558817
+   10  C(cotinine_group)[T.1]   -0.273034  0.109583  -2.491579  0.024916
+   11  amed_noalc                0.009817  0.057615    0.17039   0.86698
+   12  energy                    0.000739   0.00031   2.382036   0.03089
+   13  momage                   -0.024304  0.011016  -2.206239  0.043376
+   14  pa_tot_v0                 0.155152  0.085948   1.805191  0.091154
+   15  parity                    0.019512  0.048952   0.398583  0.695816
+

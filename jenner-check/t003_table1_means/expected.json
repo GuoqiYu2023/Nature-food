@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T10:05:00Z",
+  "_captured_run_id": "r_77aaa1bd32804108bb2f21e2288b315e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC NPAR1WAY data=chemical_diet_final_analysis"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

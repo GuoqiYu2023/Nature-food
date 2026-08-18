@@ -1,0 +1,78 @@
+---------------------------------------------------- amed_median=0 -----------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable                    Mean          Median         Std Dev   Quartile Range          Maximum         Minimum
+ ------------------------------------------------------------------------------------------------------------------
+ BetaHCH_adjusted     655.1036910     668.3241191     263.8758763      450.2876942     1033.1034483     270.1674277
+ HCB_adjusted         413.4262156     359.6577554     249.2143025      188.8425113     1034.2706503     150.9593679
+ ------------------------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------- amed_median=1 -----------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable                    Mean          Median         Std Dev   Quartile Range          Maximum         Minimum
+ ------------------------------------------------------------------------------------------------------------------
+ BetaHCH_adjusted     599.7242294     570.3253942     262.8851077      309.9496437     1022.0975096     229.0381125
+ HCB_adjusted         482.4527875     397.1397931     317.5121588      322.6148561     1275.2000000     187.7708233
+ ------------------------------------------------------------------------------------------------------------------
+
+                               The NPAR1WAY Procedure                                
+              Wilcoxon Scores (Rank Sums) for Variable BetaHCH_adjusted              
+
+amed_median         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+-----------  --------  -------------  -----------------  ----------------  ----------
+0                  10       112.0000           105.0000           13.2300     11.2000
+1                  10        98.0000           105.0000           13.2300      9.8000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         0.2800
+DF                      1
+Pr > Chi-Square    0.5967
+P Value            0.5967
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                 112.0000
+Expected Under H0                 105.0000
+Std Dev Under H0                   13.2288
+Z                                   0.5292
+Two-Sided Pr > |Z|                  0.5967
+P Value                             0.5967
+Exact Two-Sided Pr >= |S - Mean|    0.6310
+                               The NPAR1WAY Procedure                                
+                Wilcoxon Scores (Rank Sums) for Variable HCB_adjusted                
+
+amed_median         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+-----------  --------  -------------  -----------------  ----------------  ----------
+0                  10        97.0000           105.0000           13.2300      9.7000
+1                  10       113.0000           105.0000           13.2300     11.3000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         0.3657
+DF                      1
+Pr > Chi-Square    0.5453
+P Value            0.5453
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                  97.0000
+Expected Under H0                 105.0000
+Std Dev Under H0                   13.2288
+Z                                  -0.6047
+Two-Sided Pr > |Z|                  0.5453
+P Value                             0.5453
+Exact Two-Sided Pr >= |S - Mean|    0.5790
+

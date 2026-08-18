@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_figures3_sql_dynamic",
+  "source_file": "creat source results for Figure S3.sas",
+  "source_blob_sha": "789aa07db1bf267c42288163ce4d303aecaa09da",
+  "source_commit": "fe8d2924a28382d9dc4567e5ed264adf0f057018",
+  "notes": "Food-group x chemical association scan, generated dynamically: an array/vname() cross-join builds a long xv/yv variable-pair table, PROC SQL (create table ... select distinct *, monotonic() as obs) assigns each pair an observation number, and a data _null_ step drives CALL EXECUTE to invoke %RunReg(obs,y,x) once per pair -- each call runs its own PROC REG with ODS OUTPUT ParameterEstimates, then all results are concatenated and printed. Original LIBNAME (private birth-cohort dataset) replaced with 20 fabricated participants (sequential SYN### ids, no real values); food-group and chemical panels trimmed from ~90x90 combinations to 2x2=4. The array, vname(), PROC SQL create-table, and CALL EXECUTE dispatch pattern are byte-identical in structure to upstream."
+}
