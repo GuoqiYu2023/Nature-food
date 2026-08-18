@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_tables7_glimmix",
+  "source_file": "Table S7.sas",
+  "source_blob_sha": "2ce671387f044ab032978e2c7c5181a9256045e6",
+  "source_commit": "fe8d2924a28382d9dc4567e5ed264adf0f057018",
+  "notes": "Study-site sensitivity analysis: %RunReg(y,x) macro wraps PROC GLIMMIX with a CLASS statement (including the site id), a fixed-effects MODEL statement (solution ddfm=kr), a RANDOM intercept / subject=SITE_ID_fm002 type=un statement for the site-clustered random intercept, and ODS OUTPUT ParameterEstimates capture, called once per chemical biomarker. Original LIBNAME (private birth-cohort dataset) replaced with 30 fabricated participants (sequential SYN### ids, no real values) spread across 3 fake study sites; call list trimmed from ~50 chemicals to 1 representative one (log_BetaHCH). Macro, CLASS, MODEL, and RANDOM statements are byte-identical to upstream."
+}

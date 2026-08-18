@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_table3_reg",
+  "source_file": "Table 3.sas",
+  "source_blob_sha": "1994e0a8b8a7638986c3fbf196e1ed7762ab66aa",
+  "source_commit": "fe8d2924a28382d9dc4567e5ed264adf0f057018",
+  "notes": "Main-results regression: %RunReg(y,x) macro wraps PROC REG with ODS OUTPUT ParameterEstimates and TOL/VIF/COLLIN/DW/INFLUENCE diagnostics, called once per chemical biomarker against a diet-quality score plus covariates. Original LIBNAME (private birth-cohort dataset) replaced with 25 fabricated participants (sequential SYN### ids, no real values); call list trimmed from ~150 chemicals to 3 representative ones (log_BetaHCH organochlorine, log_BDE47 PBDE, log_PFOS PFAS). Macro and PROC REG statement are otherwise byte-identical to upstream."
+}

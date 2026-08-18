@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_tables6_quint_logistic",
+  "source_file": "Table S6.sas",
+  "source_blob_sha": "69b5d8b53f8caae8198674ad63658878ec4e4913",
+  "source_commit": "fe8d2924a28382d9dc4567e5ed264adf0f057018",
+  "notes": "80th-percentile dichotomization + logistic regression sensitivity analysis: %quint(indata,var,quintvar) computes percentile cutpoints via PROC UNIVARIATE (pctlpts=20 40 60 80) and CALL SYMPUT, then dichotomizes the chemical at its 80th percentile; %RunReg(y,x) runs PROC LOGISTIC (DESC, ODS OUTPUT OddsRatios) with CLASS .../param=reference ref=first and the covb/INFLUENCE options. Original LIBNAME (private birth-cohort dataset) replaced with 30 fabricated participants (sequential SYN### ids, no real values); call list trimmed from ~50 chemicals to 1 representative one (log_BetaHCH). Both macros and their PROC statements are byte-identical to upstream."
+}

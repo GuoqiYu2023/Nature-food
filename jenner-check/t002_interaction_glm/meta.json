@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_interaction_glm",
+  "source_file": "Interaction test.sas",
+  "source_blob_sha": "4b15620c378c18b4af9ca342e75cc685519c6cdd",
+  "source_commit": "fe8d2924a28382d9dc4567e5ed264adf0f057018",
+  "notes": "Race x diet-pattern interaction test: %RunReg(y,x) macro wraps PROC GLM with a CLASS statement over 5 grouped covariates and a MODEL statement carrying the momrace3*&x interaction term, called once per chemical biomarker. Original LIBNAME (private birth-cohort dataset) replaced with 25 fabricated participants (sequential SYN### ids, no real values); call list trimmed from ~150 chemicals to 1 representative one (log_BetaHCH). CLASS statement and MODEL statement (including the interaction term) are byte-identical to upstream. Note: upstream also captures the ANOVA table via 'ods output ModelANOVA=inter_&y;' and re-prints it from the captured dataset -- that ODS OUTPUT redirection is dropped here because Jenner's PROC GLM never creates the ModelANOVA ODS OUTPUT dataset (confirmed engine bug, reported separately; PROC GLM itself runs correctly and renders the same ANOVA table to the listing, which this bundle prints directly instead)."
+}

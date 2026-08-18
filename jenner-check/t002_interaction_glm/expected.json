@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-18T10:10:00Z",
+  "_captured_run_id": "r_444917c98ac941bc983003f2901e2489",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC GLM data=chemical_diet_starti_Caucasian",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

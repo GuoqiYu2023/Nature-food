@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T10:28:00Z",
+  "_captured_run_id": "r_d91e18dc1fa84bb990fe9703bd569658",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC GLIMMIX data=chemical_diet_final_analysis",
+    "NOTE: ODS OUTPUT: ParameterEstimates written to 'adjust_TEIlog_BetaHCH'.",
+    "NOTE: PROC PRINT completed: 15 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

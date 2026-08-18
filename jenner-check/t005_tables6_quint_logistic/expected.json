@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T10:18:00Z",
+  "_captured_run_id": "r_1939bd87faff42669ede0befa51b17ca",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset quintile has 1 observations and 4 variables.",
+    "NOTE: PROC LOGISTIC data=chemical_diet_80th",
+    "NOTE: PROC PRINT completed: 16 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

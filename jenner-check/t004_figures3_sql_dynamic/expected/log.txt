@@ -1,0 +1,148 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA chemical_diet_final_analysis
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote chemical_diet_final_analysis (20 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA allvar
+
+
+NOTE: Read 20 rows from chemical_diet_final_analysis.
+NOTE: Wrote allvar (80 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=allvar
+
+NOTE: 76 duplicate observations were deleted.
+NOTE: Read 80 rows from allvar.
+NOTE: Wrote allvar (4 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Table varlist created.
+NOTE: PROC SQL statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 4 rows from varlist.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS OUTPUT: All output destinations closed.
+NOTE: PROC REG data=chemical_diet_final_analysis
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: Model is not full rank for model MODEL1. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   momrace3 = Intercept - 1 * momrace1 - 1 * momrace2
+NOTE:   momBMI_group2 = Intercept - 1 * mombmi_group1
+NOTE:   momedu2 = Intercept - 1 * momedu1
+NOTE:   income_groupnew3 = Intercept - 1 * income_groupnew1 - 1 * income_groupnew2
+NOTE:   Cotinine_group2 = Intercept - 1 * cotinine_group1
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: DATA adjusted1
+
+
+NOTE: Read 18 rows from adjusted1.
+NOTE: Wrote adjusted1 (18 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS OUTPUT: All output destinations closed.
+NOTE: PROC REG data=chemical_diet_final_analysis
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: Model is not full rank for model MODEL1. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   momrace3 = Intercept - 1 * momrace1 - 1 * momrace2
+NOTE:   momBMI_group2 = Intercept - 1 * mombmi_group1
+NOTE:   momedu2 = Intercept - 1 * momedu1
+NOTE:   income_groupnew3 = Intercept - 1 * income_groupnew1 - 1 * income_groupnew2
+NOTE:   Cotinine_group2 = Intercept - 1 * cotinine_group1
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: DATA adjusted2
+
+
+NOTE: Read 18 rows from adjusted2.
+NOTE: Wrote adjusted2 (18 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS OUTPUT: All output destinations closed.
+NOTE: PROC REG data=chemical_diet_final_analysis
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: Model is not full rank for model MODEL1. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   momrace3 = Intercept - 1 * momrace1 - 1 * momrace2
+NOTE:   momBMI_group2 = Intercept - 1 * mombmi_group1
+NOTE:   momedu2 = Intercept - 1 * momedu1
+NOTE:   income_groupnew3 = Intercept - 1 * income_groupnew1 - 1 * income_groupnew2
+NOTE:   Cotinine_group2 = Intercept - 1 * cotinine_group1
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: DATA adjusted3
+
+
+NOTE: Read 18 rows from adjusted3.
+NOTE: Wrote adjusted3 (18 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS OUTPUT: All output destinations closed.
+NOTE: PROC REG data=chemical_diet_final_analysis
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: Model is not full rank for model MODEL1. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   momrace3 = Intercept - 1 * momrace1 - 1 * momrace2
+NOTE:   momBMI_group2 = Intercept - 1 * mombmi_group1
+NOTE:   momedu2 = Intercept - 1 * momedu1
+NOTE:   income_groupnew3 = Intercept - 1 * income_groupnew1 - 1 * income_groupnew2
+NOTE:   Cotinine_group2 = Intercept - 1 * cotinine_group1
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: DATA adjusted4
+
+
+NOTE: Read 18 rows from adjusted4.
+NOTE: Wrote adjusted4 (18 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA final
+
+
+NOTE: Read 18 rows from adjusted1.
+NOTE: Read 18 rows from adjusted2.
+NOTE: Read 18 rows from adjusted3.
+NOTE: Read 18 rows from adjusted4.
+NOTE: Wrote final (72 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: PROC PRINT data=final
+
+NOTE: PROC PRINT completed: 72 observations printed, 9 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: KILL option deleted 8 member(s) from library WORK.

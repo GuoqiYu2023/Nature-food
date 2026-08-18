@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T10:24:00Z",
+  "_captured_run_id": "r_30065f0e86334995921fccde6bb374c7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PLS data=chemical_diet_final_analysis_res",
+    "NOTE: PROC PLS completed.",
+    "NOTE: PROC PRINT completed: 25 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

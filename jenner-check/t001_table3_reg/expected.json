@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T09:57:18Z",
+  "_captured_run_id": "r_c2b4bb398a7747058ecb9930b3ff589b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC REG data=chemical_diet_final_analysis",
+    "NOTE: Model is not full rank for model MODEL1. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:",
+    "NOTE: Wrote adjust_TEI (54 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 54 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
